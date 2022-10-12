@@ -4,7 +4,7 @@
 > - https://app.circleci.com/projects/project-dashboard/github/Gilded-Games/
 > - Or try logging into here first with a GitHub account before choosing any of the links: https://circleci.com/vcs-authorize/
 
-Interested in helping test the Aether port or just want to check in on development progress? Our projects are now auto-building via CircleCI!
+Interested in helping test the Aether II port or just want to check in on development progress? Our projects are now auto-building via CircleCI!
 
 While our stable release builds will always be published on Curseforge, you can access immediate changes via the artefacts page of the latest commit.
 
