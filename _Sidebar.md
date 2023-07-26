@@ -1,2 +1,2 @@
 # Information
-* [CircleCI Guide](https://github.com/Gilded-Games/The-Aether-II/wiki/CircleCI-Guide)
+* [CircleCI Guide](https://github.com/The-Aether-Team/.github/wiki/CircleCI-Guide)
